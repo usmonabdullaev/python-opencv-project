@@ -1,4 +1,4 @@
-import cv2 # type: ignore
+import cv2
 
 detector = cv2.CascadeClassifier("human_face.xml")
 
