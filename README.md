@@ -4,10 +4,6 @@ A simple computer vision project
 built with **Python** and **OpenCV**
 that detects human faces in real time using a laptop webcam.
 
-## Screenshot
-
-![Example](./images/example.png)
-
 ## Features
 
 - Real-time webcam capture
